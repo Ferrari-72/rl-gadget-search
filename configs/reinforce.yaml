@@ -1,0 +1,8 @@
+seed: 0
+total_episodes: 800
+episodes_per_update: 5
+learning_rate: 0.01
+hidden_dim: 64
+reward_mode: proportional_terminal
+entropy_coef: 0.0
+value_coef: 0.0

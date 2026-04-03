@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-gadget-search"
+version = "0.1.0"
+description = "Research prototype for RL-based QUBO gadget search."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "gymnasium",
+    "matplotlib",
+    "numpy",
+    "torch",
+    "torch-geometric",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

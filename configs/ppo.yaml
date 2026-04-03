@@ -1,0 +1,10 @@
+seed: 0
+total_episodes: 800
+learning_rate: 0.003
+hidden_dim: 64
+reward_mode: proportional_terminal
+rollout_episodes: 10
+ppo_epochs: 4
+clip_coef: 0.2
+entropy_coef: 0.0
+value_coef: 0.5
