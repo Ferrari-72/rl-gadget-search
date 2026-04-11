@@ -10,6 +10,7 @@ This prototype currently covers:
 - AND truth-table semantics with pins `[1, 2, 3]`
 - a Python verifier aligned with the Julia reference energy function
 - a Gymnasium environment for sequential weight assignment
+- a Gymnasium environment for structure-only construction (`add_node`/`add_edge`/`stop`)
 - a minimal REINFORCE baseline
 - a minimal PPO baseline
 - a minimal MCTS baseline
@@ -21,6 +22,8 @@ uv sync
 uv run --with-editable . python scripts/validate_known_solution.py
 uv run --with-editable . python scripts/train_reinforce.py
 uv run --with-editable . python scripts/train_ppo.py
+uv run --with-editable . python scripts/train_reinforce_construction.py
+uv run --with-editable . python scripts/train_ppo_construction.py
 uv run --with-editable . python scripts/run_mcts.py
 ```
 

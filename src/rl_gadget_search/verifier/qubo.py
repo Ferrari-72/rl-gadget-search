@@ -1,4 +1,4 @@
-"""QUBO verifier translated from GadgetSearch.jl semantics."""
+"""QUBO verifier for truth-table functional equivalence checks."""
 
 from dataclasses import dataclass
 from typing import Sequence
